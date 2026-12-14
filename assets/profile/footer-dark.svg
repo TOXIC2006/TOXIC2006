@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Have an idea? Let's connect — sidraw2006@gmail.com"><title>Have an idea? Let's connect — sidraw2006@gmail.com</title><style>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="290" viewBox="0 0 1200 290" role="img" aria-label="Have an idea? Let's connect — sidraw2006@gmail.com"><title>Have an idea? Let's connect — sidraw2006@gmail.com</title><style>
   text {
     font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Roboto, Arial, sans-serif;
     font-kerning: normal;
@@ -12,38 +12,34 @@
     font-style: italic;
     font-weight: 400;
   }
-  .up { animation: up .85s cubic-bezier(.2,.8,.2,1) both; }
-  .fade { animation: fade 1.1s ease both; }
   .twinkle { animation: twinkle 3.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
   .glint { animation: glint 2.5s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
   .spin { animation: spin 14s linear infinite; transform-box: fill-box; transform-origin: center; }
   .ripple { animation: ripple 3.2s ease-out infinite; transform-box: fill-box; transform-origin: center; }
-  @keyframes up { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
-  @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
-  @keyframes twinkle { 0%,100% { opacity: .35; transform: scale(.6) rotate(0deg); } 50% { opacity: 1; transform: scale(1) rotate(45deg); } }
-  @keyframes glint { 0%,100% { opacity: .25; transform: scale(.45); } 50% { opacity: 1; transform: scale(1); } }
+  @keyframes twinkle { 0%,100% { opacity: .45; transform: scale(.65) rotate(0deg); } 50% { opacity: 1; transform: scale(1) rotate(45deg); } }
+  @keyframes glint { 0%,100% { opacity: .35; transform: scale(.55); } 50% { opacity: 1; transform: scale(1); } }
   @keyframes spin { to { transform: rotate(360deg); } }
   @keyframes ripple { 0% { opacity: .75; transform: scale(.4); } 100% { opacity: 0; transform: scale(2.0); } }
   @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
 </style>
-    <rect x="16" y="12" width="1168" height="236" rx="32" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <rect x="16" y="12" width="1168" height="266" rx="32" fill="#161B22" stroke="#30363D" stroke-width="1.2"/>
     <g transform="translate(72.0,62.0)"><path d="M0,-10.0 Q0,0 10.0,0 Q0,0 0,10.0 Q0,0 -10.0,0 Q0,0 0,-10.0Z" fill="#60A5FA" class="twinkle" style="animation-delay:0.20s"/></g>
-    <g transform="translate(1118.0,198.0)"><path d="M0,-12.0 Q0,0 12.0,0 Q0,0 0,12.0 Q0,0 -12.0,0 Q0,0 0,-12.0Z" fill="#FBBF24" class="twinkle" style="animation-delay:0.90s"/></g>
-    <g transform="translate(1062.0,206.0)"><path d="M0,-7.0 Q0,0 7.0,0 Q0,0 0,7.0 Q0,0 -7.0,0 Q0,0 0,-7.0Z" fill="#34D399" class="glint" style="animation-delay:1.50s"/></g>
-    <g class="fade" style="animation-delay:0.12s">
-      <rect x="1008.0" y="44" width="132.0" height="34" rx="17" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
-      <circle cx="1028.0" cy="61" r="5" fill="#34D399"/>
-      <circle cx="1028.0" cy="61" r="5" fill="#34D399" class="ripple"/>
-      <text x="1042.0" y="65.5" font-size="13.5" font-weight="500" fill="#D0D7DE">Inbox open</text>
+    <g transform="translate(1118.0,224.0)"><path d="M0,-12.0 Q0,0 12.0,0 Q0,0 0,12.0 Q0,0 -12.0,0 Q0,0 0,-12.0Z" fill="#FBBF24" class="twinkle" style="animation-delay:0.90s"/></g>
+    <g transform="translate(1062.0,232.0)"><path d="M0,-7.5 Q0,0 7.5,0 Q0,0 0,7.5 Q0,0 -7.5,0 Q0,0 0,-7.5Z" fill="#34D399" class="glint" style="animation-delay:1.50s"/></g>
+    <g>
+      <rect x="976.0" y="44" width="164.0" height="42" rx="21" fill="#0D1117" stroke="#30363D" stroke-width="1.2"/>
+      <circle cx="998.0" cy="65" r="5.5" fill="#34D399"/>
+      <circle cx="998.0" cy="65" r="5.5" fill="#34D399" class="ripple"/>
+      <text x="1014.0" y="71" font-size="18" font-weight="600" fill="#F9FAFB">Inbox open</text>
     </g>
-    <g class="up" style="animation-delay:0.06s">
-      <text x="88" y="126" font-size="56" font-weight="700" fill="#F5F5F7" letter-spacing="-2.0">Have an idea? Let&#x27;s <tspan class="serif" font-size="62" fill="#60A5FA">connect</tspan><tspan fill="#60A5FA">.</tspan></text>
+    <g>
+      <text x="80" y="138" font-size="60" font-weight="700" fill="#F9FAFB" letter-spacing="-2.0">Have an idea? Let&#x27;s <tspan class="serif" font-size="66" fill="#60A5FA">connect</tspan><tspan fill="#60A5FA">.</tspan></text>
     </g>
-    <g class="up" style="animation-delay:0.20s">
-      <text x="88" y="188" font-size="18" font-weight="500" fill="#F5F5F7">sidraw2006@gmail.com</text>
-      <g transform="translate(322.0,182.0)"><path d="M0,-7.5 Q0,0 7.5,0 Q0,0 0,7.5 Q0,0 -7.5,0 Q0,0 0,-7.5Z" fill="#34D399" class="twinkle" style="animation-delay:0.40s"/></g>
-      <text x="342" y="188" font-size="18" font-weight="400" fill="#8B949E">in/siddharth-rawat</text>
-      <g transform="translate(532.0,182.0)"><path d="M0,-7.5 Q0,0 7.5,0 Q0,0 0,7.5 Q0,0 -7.5,0 Q0,0 0,-7.5Z" fill="#FBBF24" class="twinkle" style="animation-delay:1.10s"/></g>
-      <text x="552" y="188" font-size="18" font-weight="400" fill="#8B949E">@TOXIC2006</text>
+    <g>
+      <text x="80" y="212" font-size="23" font-weight="600" fill="#F9FAFB">sidraw2006@gmail.com</text>
+      <g transform="translate(378.0,204.0)"><path d="M0,-8.5 Q0,0 8.5,0 Q0,0 0,8.5 Q0,0 -8.5,0 Q0,0 0,-8.5Z" fill="#34D399" class="twinkle" style="animation-delay:0.40s"/></g>
+      <text x="400" y="212" font-size="23" font-weight="500" fill="#9CA3AF">in/siddharth-rawat</text>
+      <g transform="translate(646.0,204.0)"><path d="M0,-8.5 Q0,0 8.5,0 Q0,0 0,8.5 Q0,0 -8.5,0 Q0,0 0,-8.5Z" fill="#FBBF24" class="twinkle" style="animation-delay:1.10s"/></g>
+      <text x="668" y="212" font-size="23" font-weight="500" fill="#9CA3AF">@TOXIC2006</text>
     </g>
     </svg>

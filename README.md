@@ -28,8 +28,21 @@
 <a href="https://surviliance01.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/project-surveillance-dark.svg"><img src="./assets/profile/project-surveillance.svg" alt="Surviliance01 — Real-Time WebRTC & WebSockets Demo" width="49%"></picture></a>
 
 <a href="https://exapnse-tracker.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/more-expense-dark.svg"><img src="./assets/profile/more-expense.svg" alt="Expense Tracker — Live Demo on Vercel" width="32%"></picture></a>
-<a href="https://github.com/TOXIC2006/ResumeBilder"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/more-resume-dark.svg"><img src="./assets/profile/more-resume.svg" alt="Resume Builder — Java Application" width="32%"></picture></a>
+<a href="https://sevak-brown.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/more-sevak-dark.svg"><img src="./assets/profile/more-sevak.svg" alt="Sevak — Live Demo on Vercel" width="32%"></picture></a>
 <a href="https://github.com/TOXIC2006?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/more-repos-dark.svg"><img src="./assets/profile/more-repos.svg" alt="All 56+ Repositories on GitHub" width="32%"></picture></a>
+
+### Live Deployments & Project Links
+
+| Project | Stack | Live Deployment | Source Code |
+| :--- | :--- | :--- | :--- |
+| **Docmind** | Java, Spring Boot, Spring AI, PGVector, React | — | [Docmind-02](https://github.com/TOXIC2006/Docmind-02) |
+| **BankEase** | Java, Spring Boot, Kafka, PostgreSQL, React | — | [Backend](https://github.com/TOXIC2006/Banking-backend-microservices-01) · [Frontend](https://github.com/TOXIC2006/BankEase-frontend-) |
+| **Hotel Microservices** | Java, Spring Boot, Config Server, MySQL | — | [microservices-Hotel-project](https://github.com/TOXIC2006/microservices-Hotel-project) |
+| **Spring AI Lab** | Java, Spring AI, LLMs, RAG | — | [-Spring-AI](https://github.com/TOXIC2006/-Spring-AI) |
+| **Surviliance01** | JavaScript, WebRTC, WebSockets | [surviliance01.vercel.app](https://surviliance01.vercel.app) | [-Surviliance01](https://github.com/TOXIC2006/-Surviliance01) |
+| **Expense Tracker** | Java, Spring Boot, React | [exapnse-tracker.vercel.app](https://exapnse-tracker.vercel.app) | [exapnse-tracker](https://github.com/TOXIC2006/exapnse-tracker) |
+| **Sevak** | HTML, CSS, JavaScript | [sevak-brown.vercel.app](https://sevak-brown.vercel.app) | [sevak](https://github.com/TOXIC2006/sevak) |
+| **Resume Builder** | Java | — | [ResumeBilder](https://github.com/TOXIC2006/ResumeBilder) |
 
 <br><br>
 
@@ -48,8 +61,8 @@
   <img src="https://raw.githubusercontent.com/TOXIC2006/TOXIC2006/output/snake-light.svg" alt="Contribution grid, eaten by a snake" width="100%">
 </picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=TOXIC2006&show_icons=true&include_all_commits=true&count_private=true&bg_color=161B22&title_color=F5F5F7&text_color=D0D7DE&icon_color=60A5FA&ring_color=3B82F6&hide_border=true&border_radius=24&custom_title=GitHub%20stats"><img src="https://github-readme-stats.vercel.app/api?username=TOXIC2006&show_icons=true&include_all_commits=true&count_private=true&bg_color=F5F5F7&title_color=1D1D1F&text_color=424245&icon_color=3B82F6&ring_color=3B82F6&hide_border=true&border_radius=24&custom_title=GitHub%20stats" alt="GitHub stats" height="190"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=TOXIC2006&background=161B22&border=30363D&stroke=30363D&ring=3B82F6&fire=F59E0B&currStreakNum=F5F5F7&sideNums=F5F5F7&currStreakLabel=60A5FA&sideLabels=8B949E&dates=8B949E&hide_border=true&border_radius=24"><img src="https://streak-stats.demolab.com?user=TOXIC2006&background=F5F5F7&border=E3E3E8&stroke=E3E3E8&ring=3B82F6&fire=F59E0B&currStreakNum=1D1D1F&sideNums=1D1D1F&currStreakLabel=3B82F6&sideLabels=6E6E73&dates=6E6E73&hide_border=true&border_radius=24" alt="Contribution streak" height="190"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=TOXIC2006&show_icons=true&include_all_commits=true&count_private=true&bg_color=161B22&title_color=F9FAFB&text_color=E5E7EB&icon_color=60A5FA&ring_color=3B82F6&hide_border=true&border_radius=24&custom_title=GitHub%20stats"><img src="https://github-readme-stats.vercel.app/api?username=TOXIC2006&show_icons=true&include_all_commits=true&count_private=true&bg_color=F5F5F7&title_color=111827&text_color=374151&icon_color=2563EB&ring_color=2563EB&hide_border=true&border_radius=24&custom_title=GitHub%20stats" alt="GitHub stats" height="190"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=TOXIC2006&background=161B22&border=30363D&stroke=30363D&ring=3B82F6&fire=F59E0B&currStreakNum=F9FAFB&sideNums=F9FAFB&currStreakLabel=60A5FA&sideLabels=9CA3AF&dates=9CA3AF&hide_border=true&border_radius=24"><img src="https://streak-stats.demolab.com?user=TOXIC2006&background=F5F5F7&border=D1D5DB&stroke=D1D5DB&ring=2563EB&fire=D97706&currStreakNum=111827&sideNums=111827&currStreakLabel=2563EB&sideLabels=4B5563&dates=4B5563&hide_border=true&border_radius=24" alt="Contribution streak" height="190"></picture>
 
 <br><br>
 
