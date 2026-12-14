@@ -21,7 +21,7 @@
 <br><br>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/section-03-dark.svg"><img src="./assets/profile/section-03.svg" alt="03 — Projects" width="100%"></picture>
-<a href="https://github.com/TOXIC2006/Docmind-02"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/project-docmind-dark.svg"><img src="./assets/profile/project-docmind.svg" alt="Docmind — AI-Powered Document Intelligence & RAG Platform" width="100%"></picture></a>
+<a href="https://docmind-02.onrender.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/project-docmind-dark.svg"><img src="./assets/profile/project-docmind.svg" alt="Docmind — AI-Powered Document Intelligence & RAG Platform" width="100%"></picture></a>
 <a href="https://github.com/TOXIC2006/Banking-backend-microservices-01"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/project-bankease-dark.svg"><img src="./assets/profile/project-bankease.svg" alt="BankEase — Microservices Net Banking Backend" width="49%"></picture></a>
 <a href="https://github.com/TOXIC2006/microservices-Hotel-project"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/project-hotel-dark.svg"><img src="./assets/profile/project-hotel.svg" alt="Hotel Microservices — Distributed Systems Architecture" width="49%"></picture></a>
 <a href="https://github.com/TOXIC2006/-Spring-AI"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/project-springai-dark.svg"><img src="./assets/profile/project-springai.svg" alt="Spring AI Lab — GenAI & RAG in Java" width="49%"></picture></a>
@@ -30,19 +30,6 @@
 <a href="https://exapnse-tracker.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/more-expense-dark.svg"><img src="./assets/profile/more-expense.svg" alt="Expense Tracker — Live Demo on Vercel" width="32%"></picture></a>
 <a href="https://sevak-brown.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/more-sevak-dark.svg"><img src="./assets/profile/more-sevak.svg" alt="Sevak — Live Demo on Vercel" width="32%"></picture></a>
 <a href="https://github.com/TOXIC2006?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/more-repos-dark.svg"><img src="./assets/profile/more-repos.svg" alt="All 56+ Repositories on GitHub" width="32%"></picture></a>
-
-### Live Deployments & Project Links
-
-| Project | Stack | Live Deployment | Source Code |
-| :--- | :--- | :--- | :--- |
-| **Docmind** | Java, Spring Boot, Spring AI, PGVector, React | — | [Docmind-02](https://github.com/TOXIC2006/Docmind-02) |
-| **BankEase** | Java, Spring Boot, Kafka, PostgreSQL, React | — | [Backend](https://github.com/TOXIC2006/Banking-backend-microservices-01) · [Frontend](https://github.com/TOXIC2006/BankEase-frontend-) |
-| **Hotel Microservices** | Java, Spring Boot, Config Server, MySQL | — | [microservices-Hotel-project](https://github.com/TOXIC2006/microservices-Hotel-project) |
-| **Spring AI Lab** | Java, Spring AI, LLMs, RAG | — | [-Spring-AI](https://github.com/TOXIC2006/-Spring-AI) |
-| **Surviliance01** | JavaScript, WebRTC, WebSockets | [surviliance01.vercel.app](https://surviliance01.vercel.app) | [-Surviliance01](https://github.com/TOXIC2006/-Surviliance01) |
-| **Expense Tracker** | Java, Spring Boot, React | [exapnse-tracker.vercel.app](https://exapnse-tracker.vercel.app) | [exapnse-tracker](https://github.com/TOXIC2006/exapnse-tracker) |
-| **Sevak** | HTML, CSS, JavaScript | [sevak-brown.vercel.app](https://sevak-brown.vercel.app) | [sevak](https://github.com/TOXIC2006/sevak) |
-| **Resume Builder** | Java | — | [ResumeBilder](https://github.com/TOXIC2006/ResumeBilder) |
 
 <br><br>
 

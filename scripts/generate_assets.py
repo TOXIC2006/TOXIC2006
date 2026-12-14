@@ -307,7 +307,7 @@ def build_featured_project(t: dict) -> str:
     {''.join(pill_parts)}
     <g>
       <rect x="936" y="120" width="204" height="58" rx="29" fill="{t['surface']}" stroke="{t['border']}" stroke-width="1.4"/>
-      <text x="1038" y="155" font-size="18.5" font-weight="700" fill="{t['blue']}" text-anchor="middle">View Repo &#x2197;</text>
+      <text x="1038" y="155" font-size="18.5" font-weight="700" fill="{t['blue']}" text-anchor="middle">Live Demo &#x2197;</text>
     </g>
     {star4(1124, 52, 10, t['amber'], "twinkle", 0.3)}
     """
