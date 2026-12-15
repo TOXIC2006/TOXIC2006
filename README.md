@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/hero-dark.svg"><img src="./assets/profile/hero.svg" alt="Hello World, I'm Siddharth — Java Full-Stack Developer, Spring Boot & Microservices, AI & RAG Systems" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/hero-dark.svg"><img src="./assets/profile/hero.svg" alt="Hello World, I'm Siddharth — Java Full-Stack Developer-AI, Spring Boot & Microservices, AI & RAG Systems" width="100%"></picture>
 
 <a href="https://www.linkedin.com/in/siddharth-rawat-921530315/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/dock-linkedin-dark.svg"><img src="./assets/profile/dock-linkedin.svg" alt="LinkedIn — siddharth-rawat" width="18%"></picture></a>
 <a href="https://leetcode.com/u/sidraw2006/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/dock-leetcode-dark.svg"><img src="./assets/profile/dock-leetcode.svg" alt="LeetCode — 400+ DSA" width="18%"></picture></a>
